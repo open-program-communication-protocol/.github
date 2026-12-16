@@ -19,6 +19,8 @@ All three are under Apache-2.0.
 
 ## Demos
 
+**[An agent draws with a person in a pane of another program](https://open-program-communication-protocol.github.io/opcp/demos/agent-draws-in-pane.html).** A Claude Code session in Telier is asked to draw a title in the style of a hand-made sketch. It sees the drawing and draws in it through Telier's operations, and redraws it when the person corrects it with the pen.
+
 **[An agent uses an operation of a program it has never seen](https://open-program-communication-protocol.github.io/opcp/demos/agent-calls-operation.html).** A Claude Code agent with no context is asked to add a task to "my todo list". It finds the running program, reads its manifest and calls its operation. The program is a JSON manifest and a few lines of shell.
 
 https://github.com/user-attachments/assets/73c47f7e-e264-469d-8761-a941e5dd517e
